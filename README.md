@@ -24,168 +24,80 @@
 <a href="#pasang-dan-jalankan"><img src="assets/nav-pasang.svg" alt="Pasang" width="180"></a>
 </div>
 
-## Apa itu GoJXL?
+<img src="assets/anim/ketik.svg" alt="Contoh perintah yang diketik" width="100%">
+
+<p align="center"><a href="#lihat-langsung">Lihat langsung</a> &nbsp;|&nbsp; <a href="#tampilan">Tampilan</a> &nbsp;|&nbsp; <a href="#pasang-dan-jalankan">Cara pakai</a> &nbsp;|&nbsp; <a href="#apa-itu-jxl">Tentang JXL</a> &nbsp;|&nbsp; <a href="#referensi-kode">Referensi</a></p>
+
+<h2>Apa itu GoJXL?</h2>
 
 Aplikasi buat ngecilin gambar jadi JXL. Tampilannya kayak desktop beneran: ada jendela, menu di atas, dock di bawah, dan bisa ganti gaya. Perintahnya bisa diketik pakai bahasa Indonesia.
 
 <img src="assets/anatomi.svg" alt="Bagian-bagian layar GoJXL" width="100%">
 
-## Animasi
+<h2>Lihat langsung</h2>
 
-### Ombak dan penyelam
+Semua gambar di bawah direkam dari aplikasi yang benar-benar jalan (mode browser di Linux). Kursornya digambar oleh skrip perekam, dan foto contohnya buatan.
 
-<img src="assets/anim/penyelam.svg" alt="Ombak dan penyelam" width="100%">
-
-### Sebelum dan sesudah
-
-<img src="assets/anim/banding.svg" alt="Sebelum dan sesudah" width="100%">
-
-### Alur kompresi
-
-<img src="assets/anim/proses.svg" alt="Alur kompresi" width="100%">
-
-### Jendela macOS, Windows, Fedora, dan Kali Linux
-
-<img src="assets/anim/jendela-os.svg" alt="Jendela macOS, Windows, Fedora, dan Kali Linux" width="100%">
-
-### Layar mulai ulang
-
-<img src="assets/anim/mulai-ulang.svg" alt="Layar mulai ulang" width="100%">
-
-## Tampilan tambahan
-
-Buka **Pengaturan**, cari kartu **Tampilan tambahan**:
-
-- **Liquid glass:** dock, bilah jendela, dan kartu jadi kaca buram.
-- **Latar slideshow:** latar berganti tiap 6 detik. Bisa pakai foto sendiri.
-- **Kursor tema:** warna kursor mengikuti warna aksen.
-- **Bandingkan gambar:** pilih file sebelum dan sesudah, lalu geser. File `.jxl` hanya tampil di browser yang mendukung JXL.
-- **Mulai ulang:** layar loading, lalu aplikasi dimuat ulang.
-
-## Galeri layar
-
-Semua layar di bagian ini ilustrasi animasi SVG, bukan rekaman aplikasi.
+<img src="assets/gif/kompres.gif" alt="Pilih, kompres, lihat hasil" width="100%">
 
 <table>
 <tr>
-<td width="50%" align="center">
-<img src="assets/layar-anim/buka.svg" alt="Membuka aplikasi" width="100%"><br>
-<b>Membuka aplikasi</b><br>
-<sub>Bilah loading terisi sebelum jendela utama tampil.</sub>
+<td width="50%" align="center" valign="top">
+<img src="assets/gif/loading.gif" alt="Loading" width="100%"><br>
+<sub>Loading</sub>
 </td>
-<td width="50%" align="center">
-<img src="assets/layar-anim/perintah.svg" alt="Ketik perintah" width="100%"><br>
-<b>Ketik perintah</b><br>
-<sub>Kotak Ctrl+K dengan saran perintah.</sub>
+<td width="50%" align="center" valign="top">
+<img src="assets/gif/tur-halaman.gif" alt="Keliling halaman" width="100%"><br>
+<sub>Keliling halaman</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" align="center">
-<img src="assets/layar-anim/seret.svg" alt="Seret dan lepas" width="100%"><br>
-<b>Seret dan lepas</b><br>
-<sub>Berkas diseret ke area tujuan.</sub>
+<td width="50%" align="center" valign="top">
+<img src="assets/gif/gaya-jendela.gif" alt="Gaya jendela: Mac, Windows, Linux, Windows 95, Android, iOS" width="100%"><br>
+<sub>Gaya jendela: Mac, Windows, Linux, Windows 95, Android, iOS</sub>
 </td>
-<td width="50%" align="center">
-<img src="assets/layar-anim/proses.svg" alt="Sedang mengompres" width="100%"><br>
-<b>Sedang mengompres</b><br>
-<sub>Tiap berkas punya bilah kemajuan sendiri.</sub>
+<td width="50%" align="center" valign="top">
+<img src="assets/gif/gaya-os.gif" alt="Warna ala distro dan OS" width="100%"><br>
+<sub>Warna ala distro dan OS</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" align="center">
-<img src="assets/layar-anim/hasil.svg" alt="Hasil kompresi" width="100%"><br>
-<b>Hasil kompresi</b><br>
-<sub>Contoh dua gambar di README: 31,7 KB jadi 24,2 KB.</sub>
+<td width="50%" align="center" valign="top">
+<img src="assets/gif/perintah.gif" alt="Ketik perintah (Ctrl+K)" width="100%"><br>
+<sub>Ketik perintah (Ctrl+K)</sub>
 </td>
-<td width="50%" align="center">
-<img src="assets/layar-anim/eror.svg" alt="Berkas tidak bisa diproses" width="100%"><br>
-<b>Berkas tidak bisa diproses</b><br>
-<sub>Pesan saat cjxl belum terpasang.</sub>
+<td width="50%" align="center" valign="top">
+<img src="assets/gif/alt-tab.gif" alt="Pindah halaman (Alt+Q)" width="100%"><br>
+<sub>Pindah halaman (Alt+Q)</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" align="center">
-<img src="assets/layar-anim/notif.svg" alt="Notifikasi" width="100%"><br>
-<b>Notifikasi</b><br>
-<sub>Toast muncul bergantian di pojok.</sub>
+<td width="50%" align="center" valign="top">
+<img src="assets/gif/klik-kanan.gif" alt="Klik kanan" width="100%"><br>
+<sub>Klik kanan</sub>
 </td>
-<td width="50%" align="center">
-<img src="assets/layar-anim/setelan.svg" alt="Pengaturan" width="100%"><br>
-<b>Pengaturan</b><br>
-<sub>Sakelar dan penggeser bergerak.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-<img src="assets/layar-anim/riwayat.svg" alt="Riwayat" width="100%"><br>
-<b>Riwayat</b><br>
-<sub>Daftar pekerjaan sebelumnya.</sub>
-</td>
-<td width="50%" align="center">
-<img src="assets/layar-anim/hp.svg" alt="Akses dari ponsel" width="100%"><br>
-<b>Akses dari ponsel</b><br>
-<sub>Mode --hp meminta PIN yang tampil di terminal.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-<img src="assets/layar-anim/tema.svg" alt="Ganti tema" width="100%"><br>
-<b>Ganti tema</b><br>
-<sub>Warna aksen berputar.</sub>
-</td>
-<td width="50%" align="center">
-<img src="assets/layar-anim/ulang.svg" alt="Mulai ulang" width="100%"><br>
-<b>Mulai ulang</b><br>
-<sub>Titik menunggu saat aplikasi dimuat ulang.</sub>
+<td width="50%" align="center" valign="top">
+<img src="assets/gif/jendela.gif" alt="Layar penuh dan jumlah panel" width="100%"><br>
+<sub>Layar penuh dan jumlah panel</sub>
 </td>
 </tr>
 </table>
 
-## Contoh gambar
+<h2>Tampilan</h2>
 
-Aplikasi memakai [foto Kolam Intel dari situs ITB](https://itb.ac.id/files/cover/170125-Kolam-Intel.jpg) sebagai tautan contoh. Bandingkan hasilnya lewat **Pengaturan → Tampilan tambahan → Bandingkan gambar**.
+Buka <b>Pengaturan</b>, lalu cari kartu <b>Tampilan tambahan</b>.
 
-## Lihat langsung
+| Fitur | Kegunaan |
+|---|---|
+| Liquid glass | dock, bilah jendela, dan kartu jadi kaca buram. |
+| Latar slideshow | latar berganti tiap 6 detik. Bisa pakai foto sendiri. |
+| Kursor tema | warna kursor mengikuti warna aksen. |
+| Bandingkan gambar | pilih file sebelum dan sesudah, lalu geser. File `.jxl` hanya tampil di browser yang mendukung JXL. |
+| Mulai ulang | layar loading, lalu aplikasi dimuat ulang. |
 
-Semua gambar di bawah direkam dari aplikasi yang benar-benar jalan (mode browser di Linux). Kursornya digambar oleh skrip perekam, dan foto contohnya buatan.
-
-### Loading
-
-<img src="assets/gif/loading.gif" alt="Loading" width="100%">
-
-### Pilih, kompres, lihat hasil
-
-<img src="assets/gif/kompres.gif" alt="Pilih, kompres, lihat hasil" width="100%">
-
-### Keliling halaman
-
-<img src="assets/gif/tur-halaman.gif" alt="Keliling halaman" width="100%">
-
-### Gaya jendela: Mac, Windows, Linux, Windows 95, Android, iOS
-
-<img src="assets/gif/gaya-jendela.gif" alt="Gaya jendela: Mac, Windows, Linux, Windows 95, Android, iOS" width="100%">
-
-### Warna ala distro dan OS
-
-<img src="assets/gif/gaya-os.gif" alt="Warna ala distro dan OS" width="100%">
-
-### Ketik perintah (Ctrl+K)
-
-<img src="assets/gif/perintah.gif" alt="Ketik perintah (Ctrl+K)" width="100%">
-
-### Pindah halaman (Alt+Q)
-
-<img src="assets/gif/alt-tab.gif" alt="Pindah halaman (Alt+Q)" width="100%">
-
-### Klik kanan
-
-<img src="assets/gif/klik-kanan.gif" alt="Klik kanan" width="100%">
-
-### Layar penuh dan jumlah panel
-
-<img src="assets/gif/jendela.gif" alt="Layar penuh dan jumlah panel" width="100%">
-
-## Windows, macOS, Linux, dan lainnya
+<details>
+<summary><b>Gaya macOS, Windows, Linux, dan lainnya</b></summary>
+<br>
 
 Ini gaya tampilan di dalam aplikasi, bukan tangkapan dari sistem operasi aslinya.
 
@@ -212,7 +124,11 @@ Ini gaya tampilan di dalam aplikasi, bukan tangkapan dari sistem operasi aslinya
 </tr>
 </table>
 
-## Setiap halaman
+</details>
+
+<details>
+<summary><b>Tangkapan setiap halaman</b></summary>
+<br>
 
 Klik gambar untuk ukuran penuh.
 
@@ -255,11 +171,120 @@ Klik gambar untuk ukuran penuh.
 </tr>
 </table>
 
-## Fitur sampai ke akarnya
+</details>
 
-Daftar lengkapnya ada di **[FITUR.md](FITUR.md)**: fitur aplikasi, pusat sistem, halaman Alat, animasi loading, tema, bahasa, perintah, sampai rute API.
+<h2>Animasi</h2>
 
-## Contoh pakai
+Bagian ini ilustrasi, bukan rekaman aplikasi.
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/anim/banding.svg" alt="Sebelum dan sesudah" width="100%"><br>
+<sub>Sebelum dan sesudah</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/anim/proses.svg" alt="Alur kompresi" width="100%"><br>
+<sub>Alur kompresi</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/anim/jendela-os.svg" alt="Gaya jendela" width="100%"><br>
+<sub>Gaya jendela</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/anim/penyelam.svg" alt="Ombak dan penyelam" width="100%"><br>
+<sub>Ombak dan penyelam</sub>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>12 layar lainnya</b></summary>
+<br>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<img src="assets/layar-anim/buka.svg" alt="Membuka aplikasi" width="100%"><br>
+<sub>Membuka aplikasi</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="assets/layar-anim/perintah.svg" alt="Ketik perintah" width="100%"><br>
+<sub>Ketik perintah</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="assets/layar-anim/seret.svg" alt="Seret dan lepas" width="100%"><br>
+<sub>Seret dan lepas</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<img src="assets/layar-anim/proses.svg" alt="Sedang mengompres" width="100%"><br>
+<sub>Sedang mengompres</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="assets/layar-anim/hasil.svg" alt="Hasil kompresi" width="100%"><br>
+<sub>Hasil kompresi</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="assets/layar-anim/eror.svg" alt="Berkas tidak bisa diproses" width="100%"><br>
+<sub>Berkas tidak bisa diproses</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<img src="assets/layar-anim/notif.svg" alt="Notifikasi" width="100%"><br>
+<sub>Notifikasi</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="assets/layar-anim/setelan.svg" alt="Pengaturan" width="100%"><br>
+<sub>Pengaturan</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="assets/layar-anim/riwayat.svg" alt="Riwayat" width="100%"><br>
+<sub>Riwayat</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<img src="assets/layar-anim/hp.svg" alt="Akses dari ponsel" width="100%"><br>
+<sub>Akses dari ponsel</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="assets/layar-anim/tema.svg" alt="Ganti tema" width="100%"><br>
+<sub>Ganti tema</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="assets/layar-anim/ulang.svg" alt="Mulai ulang" width="100%"><br>
+<sub>Mulai ulang</sub>
+</td>
+</tr>
+</table>
+
+</details>
+
+Aplikasi memakai [foto Kolam Intel dari situs ITB](https://itb.ac.id/files/cover/170125-Kolam-Intel.jpg) sebagai tautan contoh. Bandingkan hasilnya lewat **Pengaturan → Tampilan tambahan → Bandingkan gambar**.
+
+<h2>Pasang dan jalankan</h2>
+
+| OS | `cjxl` + `djxl` |
+|---|---|
+| Ubuntu / Debian | `sudo apt install libjxl-tools` |
+| macOS | `brew install jpeg-xl` |
+| Windows | [libjxl releases](https://github.com/libjxl/libjxl/releases) → PATH |
+
+```bash
+pip install flask pillow flaskwebgui
+pip install win11toast      # opsional, notifikasi Windows
+
+python ZenJXL2.py           # jendela desktop
+python ZenJXL2.py --dev     # browser: http://127.0.0.1:5123
+python ZenJXL2.py --hp      # akses dari ponsel (Wi-Fi sama, pakai PIN di terminal)
+```
+
+<h2>Contoh pakai</h2>
 
 **Foto buat website:** pilih file, ketik `preset web`, klik Mulai kompres.
 
@@ -269,7 +294,39 @@ Daftar lengkapnya ada di **[FITUR.md](FITUR.md)**: fitur aplikasi, pusat sistem,
 
 Hasil nyata dari dua gambar contoh di atas: 31,7 KB jadi 24,2 KB. Foto asli hasilnya bisa beda jauh.
 
-## Apa itu JXL
+<h2>Perintah bahasa Indonesia</h2>
+
+<img src="assets/perintah.svg" alt="Contoh perintah bahasa Indonesia" width="100%">
+
+`perintah_id.py` mengenali **99.803 entri perintah** hasil kombinasi kata kerja, parameter, preset, dan saklar. Rangkai beberapa perintah dengan `lalu`, `kemudian`, atau `;`.
+
+| Ketik | Hasil |
+|---|---|
+| `buka hasil` | Pindah ke halaman Hasil |
+| `preset web` | Pakai preset Web |
+| `gaya fedora` | Ganti gaya tampilan |
+| `bayangan 70` | Atur bayangan jendela |
+
+<h2>Preset</h2>
+
+| Preset | Kualitas | Effort | Skala | Lebar maks. | Untuk |
+|---|--:|--:|--:|--:|---|
+| Web | 82 | 7 | 100% | – | situs web |
+| Sosmed | 75 | 6 | 80% | 1080 | unggahan |
+| Cetak | 95 | 9 | 100% | – | cetak |
+| Arsip | lossless | 9 | 100% | – | simpan jangka panjang |
+| Kecil | 60 | 8 | 70% | 1280 | hemat ruang |
+| Ekstrem | 20 | 9 | 50% | 800 | sangat kecil, ada artefak |
+| Ultra | 10 | 9 | 25% | 480 | sekecil mungkin |
+| Thumbnail | 40 | 8 | 25% | 320 | pratinjau |
+| Screenshot | 90 | 9 | 100% | – | tangkapan layar |
+| Foto | 88 | 8 | 100% | – | foto |
+
+<h2>Fitur sampai ke akarnya</h2>
+
+Daftar lengkapnya ada di **[FITUR.md](FITUR.md)**: fitur aplikasi, pusat sistem, halaman Alat, animasi loading, tema, bahasa, perintah, sampai rute API.
+
+<h2>Apa itu JXL</h2>
 
 **JPEG XL** (`.jxl`) adalah format gambar dari komite JPEG, distandarkan sebagai ISO/IEC 18181. Satu format untuk foto, grafik, dan tangkapan layar.
 
@@ -290,7 +347,7 @@ Hasil nyata dari dua gambar contoh di atas: 31,7 KB jadi 24,2 KB. Foto asli hasi
 
 <img src="assets/progresif.svg" alt="Ilustrasi decode progresif" width="100%">
 
-### Dukungan browser (Desember 2026)
+<h3>Dukungan browser (Desember 2026)</h3>
 
 | Browser | Status |
 |---|---|
@@ -308,7 +365,7 @@ Untuk situs web, tetap sediakan cadangan:
 </picture>
 ```
 
-## Proses kompresi
+<h2>Proses kompresi</h2>
 
 <img src="assets/encode.svg" alt="Jalur encoder VarDCT" width="100%">
 
@@ -319,7 +376,7 @@ Untuk situs web, tetap sediakan cadangan:
 
 **Modular** adalah jalur kedua: memprediksi tiap piksel dari tetangganya lalu menyimpan selisihnya. Cocok untuk lossless, grafik, dan tangkapan layar.
 
-### Yang terjadi di GoJXL
+<h3>Yang terjadi di GoJXL</h3>
 
 ```mermaid
 flowchart TD
@@ -343,7 +400,7 @@ Untuk memulihkan JPEG asli persis, pakai `djxl foto.jxl foto.jpg` langsung.
 
 Ada juga mode **ukuran pas**: kompresi lossless, lalu bila hasilnya lebih kecil dari target, ditambah data kosong. Piksel tidak berubah.
 
-### Arti pengaturan
+<h3>Arti pengaturan</h3>
 
 | Pengaturan | Penjelasan |
 |---|---|
@@ -357,26 +414,13 @@ cjxl foto.png foto.jxl -d 0            # lossless
 djxl foto.jxl foto.png                 # buka kembali
 ```
 
-## Perintah bahasa Indonesia
-
-<img src="assets/perintah.svg" alt="Contoh perintah bahasa Indonesia" width="100%">
-
-`perintah_id.py` mengenali **99.803 entri perintah** hasil kombinasi kata kerja, parameter, preset, dan saklar. Rangkai beberapa perintah dengan `lalu`, `kemudian`, atau `;`.
-
-| Ketik | Hasil |
-|---|---|
-| `buka hasil` | Pindah ke halaman Hasil |
-| `preset web` | Pakai preset Web |
-| `gaya fedora` | Ganti gaya tampilan |
-| `bayangan 70` | Atur bayangan jendela |
-
-## Yang belum beres
+<h2>Yang belum beres</h2>
 
 - Mode target ukuran berhenti di kualitas 50 kalau sudah muat.
 - JXL ke JPG lewat aplikasi belum memulihkan JPEG asli.
 - Di gaya Windows 95, sebagian teks susah dibaca.
 
-## Tanya jawab
+<h2>Tanya jawab</h2>
 
 <details><summary>Kenapa muncul "cjxl tidak ditemukan"?</summary>
 
@@ -388,39 +432,7 @@ Pasang libjxl dan pastikan `cjxl` serta `djxl` ada di PATH.
 Biasanya karena mode lossless dipakai pada gambar yang sebelumnya sudah dikompres lossy, atau kualitas diset sangat tinggi.
 </details>
 
-## Preset
-
-| Preset | Kualitas | Effort | Skala | Lebar maks. | Untuk |
-|---|--:|--:|--:|--:|---|
-| Web | 82 | 7 | 100% | – | situs web |
-| Sosmed | 75 | 6 | 80% | 1080 | unggahan |
-| Cetak | 95 | 9 | 100% | – | cetak |
-| Arsip | lossless | 9 | 100% | – | simpan jangka panjang |
-| Kecil | 60 | 8 | 70% | 1280 | hemat ruang |
-| Ekstrem | 20 | 9 | 50% | 800 | sangat kecil, ada artefak |
-| Ultra | 10 | 9 | 25% | 480 | sekecil mungkin |
-| Thumbnail | 40 | 8 | 25% | 320 | pratinjau |
-| Screenshot | 90 | 9 | 100% | – | tangkapan layar |
-| Foto | 88 | 8 | 100% | – | foto |
-
-## Pasang dan jalankan
-
-| OS | `cjxl` + `djxl` |
-|---|---|
-| Ubuntu / Debian | `sudo apt install libjxl-tools` |
-| macOS | `brew install jpeg-xl` |
-| Windows | [libjxl releases](https://github.com/libjxl/libjxl/releases) → PATH |
-
-```bash
-pip install flask pillow flaskwebgui
-pip install win11toast      # opsional, notifikasi Windows
-
-python ZenJXL2.py           # jendela desktop
-python ZenJXL2.py --dev     # browser: http://127.0.0.1:5123
-python ZenJXL2.py --hp      # akses dari ponsel (Wi-Fi sama, pakai PIN di terminal)
-```
-
-## Struktur proyek
+<h2>Struktur proyek</h2>
 
 ```text
 ZenJXL2.py        server Flask + antarmuka
@@ -432,7 +444,7 @@ social.json       akun kreator
 assets/           logo, animasi SVG, tangkapan layar
 ```
 
-## Referensi kode
+<h2>Referensi kode</h2>
 
 Diambil langsung dari `ZenJXL2.py`. Nomor baris mengacu ke berkas asli, sebelum tambahan tampilan. Klik untuk membuka.
 
@@ -1244,13 +1256,13 @@ Diambil langsung dari `ZenJXL2.py`. Nomor baris mengacu ke berkas asli, sebelum 
 
 </details>
 
-## Bahasa pemrograman
+<h2>Bahasa pemrograman</h2>
 
 <img src="assets/bahasa.svg" alt="JavaScript 73,1%, Python 17,4%, CSS 6,7%, HTML 2,8%" width="100%">
 
 <img src="assets/gelombang.svg" alt="" width="100%">
 
-## Kreator
+<h2>Kreator</h2>
 
 <div align="center">
 
