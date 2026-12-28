@@ -1,0 +1,602 @@
+[
+ {
+  "nama": "Malam Nila",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#6f86c9",
+  "terang": false
+ },
+ {
+  "nama": "Malam Soga",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#b9815a",
+  "terang": false
+ },
+ {
+  "nama": "Malam Daun",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#7fa66b",
+  "terang": false
+ },
+ {
+  "nama": "Malam Toska",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#4fa9a0",
+  "terang": false
+ },
+ {
+  "nama": "Malam Terakota",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#c4765f",
+  "terang": false
+ },
+ {
+  "nama": "Malam Kunyit",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#cfa23f",
+  "terang": false
+ },
+ {
+  "nama": "Malam Manggis",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#9a6d9e",
+  "terang": false
+ },
+ {
+  "nama": "Malam Jambu",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#c97b8b",
+  "terang": false
+ },
+ {
+  "nama": "Malam Laut",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#4f93b8",
+  "terang": false
+ },
+ {
+  "nama": "Malam Lumut",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#8a9a5b",
+  "terang": false
+ },
+ {
+  "nama": "Malam Bata",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#b5655a",
+  "terang": false
+ },
+ {
+  "nama": "Malam Langit",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#74a8d4",
+  "terang": false
+ },
+ {
+  "nama": "Malam Kopi",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#a1846b",
+  "terang": false
+ },
+ {
+  "nama": "Malam Anggrek",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#a98fc4",
+  "terang": false
+ },
+ {
+  "nama": "Malam Pandan",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#66a878",
+  "terang": false
+ },
+ {
+  "nama": "Malam Tembaga",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#c28a4e",
+  "terang": false
+ },
+ {
+  "nama": "Malam Kelabu",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#8d9aa5",
+  "terang": false
+ },
+ {
+  "nama": "Malam Salak",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#a9746e",
+  "terang": false
+ },
+ {
+  "nama": "Malam Telaga",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#5f9e8f",
+  "terang": false
+ },
+ {
+  "nama": "Malam Senja",
+  "latar": "hsl(215 14% 9%)",
+  "aksen": "#d08f70",
+  "terang": false
+ },
+ {
+  "nama": "Arang Nila",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#6f86c9",
+  "terang": false
+ },
+ {
+  "nama": "Arang Soga",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#b9815a",
+  "terang": false
+ },
+ {
+  "nama": "Arang Daun",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#7fa66b",
+  "terang": false
+ },
+ {
+  "nama": "Arang Toska",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#4fa9a0",
+  "terang": false
+ },
+ {
+  "nama": "Arang Terakota",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#c4765f",
+  "terang": false
+ },
+ {
+  "nama": "Arang Kunyit",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#cfa23f",
+  "terang": false
+ },
+ {
+  "nama": "Arang Manggis",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#9a6d9e",
+  "terang": false
+ },
+ {
+  "nama": "Arang Jambu",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#c97b8b",
+  "terang": false
+ },
+ {
+  "nama": "Arang Laut",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#4f93b8",
+  "terang": false
+ },
+ {
+  "nama": "Arang Lumut",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#8a9a5b",
+  "terang": false
+ },
+ {
+  "nama": "Arang Bata",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#b5655a",
+  "terang": false
+ },
+ {
+  "nama": "Arang Langit",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#74a8d4",
+  "terang": false
+ },
+ {
+  "nama": "Arang Kopi",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#a1846b",
+  "terang": false
+ },
+ {
+  "nama": "Arang Anggrek",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#a98fc4",
+  "terang": false
+ },
+ {
+  "nama": "Arang Pandan",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#66a878",
+  "terang": false
+ },
+ {
+  "nama": "Arang Tembaga",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#c28a4e",
+  "terang": false
+ },
+ {
+  "nama": "Arang Kelabu",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#8d9aa5",
+  "terang": false
+ },
+ {
+  "nama": "Arang Salak",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#a9746e",
+  "terang": false
+ },
+ {
+  "nama": "Arang Telaga",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#5f9e8f",
+  "terang": false
+ },
+ {
+  "nama": "Arang Senja",
+  "latar": "hsl(30 5% 11%)",
+  "aksen": "#d08f70",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Nila",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#6f86c9",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Soga",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#b9815a",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Daun",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#7fa66b",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Toska",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#4fa9a0",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Terakota",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#c4765f",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Kunyit",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#cfa23f",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Manggis",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#9a6d9e",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Jambu",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#c97b8b",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Laut",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#4f93b8",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Lumut",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#8a9a5b",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Bata",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#b5655a",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Langit",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#74a8d4",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Kopi",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#a1846b",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Anggrek",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#a98fc4",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Pandan",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#66a878",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Tembaga",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#c28a4e",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Kelabu",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#8d9aa5",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Salak",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#a9746e",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Telaga",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#5f9e8f",
+  "terang": false
+ },
+ {
+  "nama": "Hutan Senja",
+  "latar": "hsl(160 14% 10%)",
+  "aksen": "#d08f70",
+  "terang": false
+ },
+ {
+  "nama": "Kertas Nila",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#6f86c9",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Soga",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#b9815a",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Daun",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#7fa66b",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Toska",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#4fa9a0",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Terakota",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#c4765f",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Kunyit",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#cfa23f",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Manggis",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#9a6d9e",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Jambu",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#c97b8b",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Laut",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#4f93b8",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Lumut",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#8a9a5b",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Bata",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#b5655a",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Langit",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#74a8d4",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Kopi",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#a1846b",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Anggrek",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#a98fc4",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Pandan",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#66a878",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Tembaga",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#c28a4e",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Kelabu",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#8d9aa5",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Salak",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#a9746e",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Telaga",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#5f9e8f",
+  "terang": true
+ },
+ {
+  "nama": "Kertas Senja",
+  "latar": "hsl(40 22% 95%)",
+  "aksen": "#d08f70",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Nila",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#6f86c9",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Soga",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#b9815a",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Daun",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#7fa66b",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Toska",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#4fa9a0",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Terakota",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#c4765f",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Kunyit",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#cfa23f",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Manggis",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#9a6d9e",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Jambu",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#c97b8b",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Laut",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#4f93b8",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Lumut",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#8a9a5b",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Bata",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#b5655a",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Langit",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#74a8d4",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Kopi",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#a1846b",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Anggrek",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#a98fc4",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Pandan",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#66a878",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Tembaga",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#c28a4e",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Kelabu",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#8d9aa5",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Salak",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#a9746e",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Telaga",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#5f9e8f",
+  "terang": true
+ },
+ {
+  "nama": "Kabut Senja",
+  "latar": "hsl(200 16% 93%)",
+  "aksen": "#d08f70",
+  "terang": true
+ }
+]
