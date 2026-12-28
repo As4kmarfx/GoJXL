@@ -17,54 +17,230 @@
 
 <img src="assets/gelombang.svg" alt="" width="100%">
 
+<div align="center">
+<a href="#apa-itu-jxl"><img src="assets/nav-jxl.svg" alt="Apa itu JXL" width="180"></a>
+<a href="#proses-kompresi"><img src="assets/nav-proses.svg" alt="Proses" width="180"></a>
+<a href="#fitur-sampai-ke-akarnya"><img src="assets/nav-fitur.svg" alt="Fitur" width="180"></a>
+<a href="#pasang-dan-jalankan"><img src="assets/nav-pasang.svg" alt="Pasang" width="180"></a>
+</div>
+
 ## Apa itu GoJXL?
 
-GoJXL adalah aplikasi untuk mengompres, membuka kembali, dan membandingkan gambar **JPEG XL (`.jxl`)**. Jalan sebagai jendela desktop atau di browser, dengan tampilan ala sistem operasi: bilah menu, jendela, dock, dan panel yang bisa diubah ukurannya.
+Aplikasi buat ngecilin gambar jadi JXL. Tampilannya kayak desktop beneran: ada jendela, menu di atas, dock di bawah, dan bisa ganti gaya. Perintahnya bisa diketik pakai bahasa Indonesia.
 
-**Daftar isi:** [Tampilan](#tampilan) · [Alur](#alur-kerja) · [Fitur](#fitur) · [Perintah](#perintah-bahasa-indonesia) · [Preset](#preset) · [Pasang](#pasang-dan-jalankan) · [Kode](#bahasa-pemrograman) · [Media sosial](#kreator)
+<img src="assets/anatomi.svg" alt="Bagian-bagian layar GoJXL" width="100%">
 
-## Tampilan
+## Lihat langsung
 
-<img src="assets/layar-pembuka.png" alt="Layar pembuka" width="100%">
+Semua gambar di bawah direkam dari aplikasi yang benar-benar jalan (mode browser di Linux). Kursornya digambar oleh skrip perekam, dan foto contohnya buatan.
 
-<p align="center"><sub>Layar pembuka</sub></p>
+### Loading
 
-<img src="assets/layar-sumber.png" alt="Sumber: pilih file, daftar, dan pratinjau" width="100%">
+<img src="assets/gif/loading.gif" alt="Loading" width="100%">
 
-<p align="center"><sub>Sumber: pilih file, daftar, dan pratinjau</sub></p>
+### Pilih, kompres, lihat hasil
 
-<img src="assets/layar-hasil.png" alt="Hasil: ukuran sebelum dan sesudah, rasio, waktu, ekspor" width="100%">
+<img src="assets/gif/kompres.gif" alt="Pilih, kompres, lihat hasil" width="100%">
 
-<p align="center"><sub>Hasil: ukuran sebelum dan sesudah, rasio, waktu, ekspor</sub></p>
+### Keliling halaman
 
-## Alur kerja
+<img src="assets/gif/tur-halaman.gif" alt="Keliling halaman" width="100%">
 
-<img src="assets/alur.svg" alt="Pilih gambar, cek isi file, atur preset, encode, hasil" width="100%">
+### Gaya jendela: Mac, Windows, Linux, Windows 95, Android, iOS
 
-```mermaid
-flowchart LR
-  A[Antarmuka HTML/CSS/JS] -->|/api| B[Flask]
-  B --> C[cjxl]
-  B --> D[djxl]
-  B --> E[Pillow]
-  A --> F[perintah_id.py]
+<img src="assets/gif/gaya-jendela.gif" alt="Gaya jendela: Mac, Windows, Linux, Windows 95, Android, iOS" width="100%">
+
+### Warna ala distro dan OS
+
+<img src="assets/gif/gaya-os.gif" alt="Warna ala distro dan OS" width="100%">
+
+### Ketik perintah (Ctrl+K)
+
+<img src="assets/gif/perintah.gif" alt="Ketik perintah (Ctrl+K)" width="100%">
+
+### Pindah halaman (Alt+Q)
+
+<img src="assets/gif/alt-tab.gif" alt="Pindah halaman (Alt+Q)" width="100%">
+
+### Klik kanan
+
+<img src="assets/gif/klik-kanan.gif" alt="Klik kanan" width="100%">
+
+### Layar penuh dan jumlah panel
+
+<img src="assets/gif/jendela.gif" alt="Layar penuh dan jumlah panel" width="100%">
+
+## Windows, macOS, Linux, dan lainnya
+
+Ini gaya tampilan di dalam aplikasi, bukan tangkapan dari sistem operasi aslinya.
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="assets/layar/jendela-mac.png"><img src="assets/layar/jendela-mac.png" alt="macOS"></a><br><sub>macOS</sub></td>
+<td width="50%" align="center"><a href="assets/layar/jendela-win.png"><img src="assets/layar/jendela-win.png" alt="Windows"></a><br><sub>Windows</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="assets/layar/jendela-linux.png"><img src="assets/layar/jendela-linux.png" alt="Linux"></a><br><sub>Linux</sub></td>
+<td width="50%" align="center"><a href="assets/layar/jendela-win95.png"><img src="assets/layar/jendela-win95.png" alt="Windows 95"></a><br><sub>Windows 95</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="assets/layar/jendela-android.png"><img src="assets/layar/jendela-android.png" alt="Android"></a><br><sub>Android</sub></td>
+<td width="50%" align="center"><a href="assets/layar/jendela-ios.png"><img src="assets/layar/jendela-ios.png" alt="iOS"></a><br><sub>iOS</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="assets/layar/os-ubuntu.png"><img src="assets/layar/os-ubuntu.png" alt="Ubuntu"></a><br><sub>Ubuntu</sub></td>
+<td width="50%" align="center"><a href="assets/layar/os-fedora.png"><img src="assets/layar/os-fedora.png" alt="Fedora"></a><br><sub>Fedora</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="assets/layar/os-kde.png"><img src="assets/layar/os-kde.png" alt="KDE"></a><br><sub>KDE</sub></td>
+<td width="50%" align="center"><a href="assets/layar/os-kali.png"><img src="assets/layar/os-kali.png" alt="Kali"></a><br><sub>Kali</sub></td>
+</tr>
+</table>
+
+## Setiap halaman
+
+Klik gambar untuk ukuran penuh.
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="assets/layar/source.png"><img src="assets/layar/source.png" alt="Sumber"></a><br><sub>Sumber</sub></td>
+<td width="50%" align="center"><a href="assets/layar/results.png"><img src="assets/layar/results.png" alt="Hasil"></a><br><sub>Hasil</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="assets/layar/settings.png"><img src="assets/layar/settings.png" alt="Pengaturan"></a><br><sub>Pengaturan</sub></td>
+<td width="50%" align="center"><a href="assets/layar/expert.png"><img src="assets/layar/expert.png" alt="Expert"></a><br><sub>Expert</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="assets/layar/tools.png"><img src="assets/layar/tools.png" alt="Alat"></a><br><sub>Alat</sub></td>
+<td width="50%" align="center"><a href="assets/layar/history.png"><img src="assets/layar/history.png" alt="History"></a><br><sub>History</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="assets/layar/log.png"><img src="assets/layar/log.png" alt="Log"></a><br><sub>Log</sub></td>
+<td width="50%" align="center"><a href="assets/layar/meta.png"><img src="assets/layar/meta.png" alt="Metadata"></a><br><sub>Metadata</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="assets/layar/contoh.png"><img src="assets/layar/contoh.png" alt="Contoh"></a><br><sub>Contoh</sub></td>
+<td width="50%" align="center"><a href="assets/layar/live.png"><img src="assets/layar/live.png" alt="Pratinjau"></a><br><sub>Pratinjau</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="assets/layar/format.png"><img src="assets/layar/format.png" alt="Format"></a><br><sub>Format</sub></td>
+<td width="50%" align="center"><a href="assets/layar/plugin.png"><img src="assets/layar/plugin.png" alt="Plugin"></a><br><sub>Plugin</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="assets/layar/belajar.png"><img src="assets/layar/belajar.png" alt="Belajar"></a><br><sub>Belajar</sub></td>
+<td width="50%" align="center"><a href="assets/layar/infoplus.png"><img src="assets/layar/infoplus.png" alt="Info lengkap"></a><br><sub>Info lengkap</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="assets/layar/animasi.png"><img src="assets/layar/animasi.png" alt="Animasi"></a><br><sub>Animasi</sub></td>
+<td width="50%" align="center"><a href="assets/layar/sistem.png"><img src="assets/layar/sistem.png" alt="Sistem"></a><br><sub>Sistem</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="assets/layar/about.png"><img src="assets/layar/about.png" alt="Tentang"></a><br><sub>Tentang</sub></td>
+<td width="50%" align="center"><a href="assets/layar/klik-kanan.png"><img src="assets/layar/klik-kanan.png" alt="Menu klik kanan"></a><br><sub>Menu klik kanan</sub></td>
+</tr>
+</table>
+
+## Fitur sampai ke akarnya
+
+Daftar lengkapnya ada di **[FITUR.md](FITUR.md)**: fitur aplikasi, pusat sistem, halaman Alat, animasi loading, tema, bahasa, perintah, sampai rute API.
+
+## Contoh pakai
+
+**Foto buat website:** pilih file, ketik `preset web`, klik Mulai kompres.
+
+**Simpan arsip tanpa rugi:** pakai preset Arsip.
+
+**Folder screenshot:** pilih Folder, pakai preset Screenshot.
+
+Hasil nyata dari dua gambar contoh di atas: 31,7 KB jadi 24,2 KB. Foto asli hasilnya bisa beda jauh.
+
+## Apa itu JXL
+
+**JPEG XL** (`.jxl`) adalah format gambar dari komite JPEG, distandarkan sebagai ISO/IEC 18181. Satu format untuk foto, grafik, dan tangkapan layar.
+
+| Kemampuan | Artinya |
+|---|---|
+| Lossy dan lossless | Pilih ukuran kecil atau piksel persis sama |
+| Transkode JPEG | JPEG lama mengecil tanpa turun kualitas, dan bisa dikembalikan |
+| HDR dan bit tinggi | Warna dan gradasi lebih kaya daripada JPEG 8-bit |
+| Transparansi dan animasi | Bisa menggantikan banyak pemakaian PNG dan GIF |
+| Progresif | Gambar kasar tampil dulu, lalu menajam |
+
+| | JPEG | PNG | WebP | AVIF | JXL |
+|---|:-:|:-:|:-:|:-:|:-:|
+| Lossy | ya | – | ya | ya | ya |
+| Lossless | – | ya | ya | ya | ya |
+| Transparansi | – | ya | ya | ya | ya |
+| Transkode JPEG tanpa rugi | – | – | – | – | ya |
+
+<img src="assets/progresif.svg" alt="Ilustrasi decode progresif" width="100%">
+
+### Dukungan browser (Desember 2026)
+
+| Browser | Status |
+|---|---|
+| Chrome | Aktif bawaan sejak versi 155 |
+| Firefox | Aktif bawaan sejak versi 158 |
+| Safari | Sejak versi 17, dukungan sebagian |
+| Edge | Belum |
+
+Untuk situs web, tetap sediakan cadangan:
+
+```html
+<picture>
+  <source srcset="foto.jxl" type="image/jxl">
+  <img src="foto.jpg" alt="Foto">
+</picture>
 ```
 
-## Fitur
+## Proses kompresi
 
-| Bidang | Isi |
+<img src="assets/encode.svg" alt="Jalur encoder VarDCT" width="100%">
+
+1. **XYB:** warna diubah ke ruang yang meniru cara mata melihat.
+2. **DCT blok variabel:** area rata memakai blok besar, area detail memakai blok kecil.
+3. **Kuantisasi adaptif:** detail yang kurang terlihat disimpan lebih hemat. Di sinilah data dibuang pada mode lossy.
+4. **Pengodean entropi (ANS):** hasilnya dipadatkan tanpa kehilangan apa pun.
+
+**Modular** adalah jalur kedua: memprediksi tiap piksel dari tetangganya lalu menyimpan selisihnya. Cocok untuk lossless, grafik, dan tangkapan layar.
+
+### Yang terjadi di GoJXL
+
+```mermaid
+flowchart TD
+  A[File masuk] --> B{Isinya gambar?}
+  B -- tidak --> X[Ditolak]
+  B -- ya --> C{JPEG tanpa resize atau edit, EXIF disimpan, lossless JPEG aktif?}
+  C -- ya --> D[cjxl langsung]
+  C -- tidak --> E[Pillow: orientasi, putar, balik, watermark, resize]
+  E --> F[PNG sementara] --> G[cjxl]
+  D --> H[Ukuran, rasio, waktu]
+  G --> H
+```
+
+Diagram ini menggambarkan mode normal. Pada jalur Pillow, gambar 16-bit bisa turun presisinya.
+
+<img src="assets/jpeg-bolak-balik.svg" alt="JPEG ke JXL dan kembali" width="100%">
+
+Untuk memulihkan JPEG asli persis, pakai `djxl foto.jxl foto.jpg` langsung.
+
+<img src="assets/target.svg" alt="4 fase mode target ukuran" width="100%">
+
+Ada juga mode **ukuran pas**: kompresi lossless, lalu bila hasilnya lebih kecil dari target, ditambah data kosong. Piksel tidak berubah.
+
+### Arti pengaturan
+
+| Pengaturan | Penjelasan |
 |---|---|
-| Input | Pilih file, folder, tempel clipboard, seret-lepas, cari duplikat. JPG, PNG, WebP, BMP, TIFF, GIF, JXL |
-| Kompresi | Preset, kualitas, effort, skala, lebar maksimum, lossless, target ukuran file, jeda/lanjut/stop |
-| Decode | JXL kembali ke gambar biasa |
-| Analisis | Pratinjau, info, EXIF, histogram, palet, bandingkan, benchmark |
-| Ekspor | CSV, JSON, laporan HTML, ZIP semua JXL, contact sheet |
-| Otomatisasi | Pantau folder (watch), mode otomatis, profil, riwayat |
-| Tampilan | 100 tema warna, gaya OS (macOS, Fedora, Ubuntu, Mint, Arch, dll.), Google Fonts, 1–6 panel |
-| Bahasa | Daftar 110 bahasa dunia dan 110 bahasa daerah (terjemahan antarmuka belum tersedia untuk semuanya) |
-| Alat | Halaman Alat berisi ribuan entri, termasuk 100 alat sistem |
-| Suara | Nada bawaan dan suara buatan kreator lain yang bisa ditambahkan |
-| Ponsel | Mode `--hp` dengan PIN |
+| Quality (`-q`) | Makin tinggi makin bagus. 90 kira-kira setara distance 1.0 |
+| Distance (`-d`) | 0 = lossless, 1.0 = nyaris tak terlihat bedanya |
+| Effort (`-e`) | Makin tinggi makin lama, biasanya makin kecil |
+
+```bash
+cjxl foto.png foto.jxl -d 1.0 -e 7     # lossy berkualitas tinggi
+cjxl foto.png foto.jxl -d 0            # lossless
+djxl foto.jxl foto.png                 # buka kembali
+```
 
 ## Perintah bahasa Indonesia
 
@@ -78,6 +254,24 @@ flowchart LR
 | `preset web` | Pakai preset Web |
 | `gaya fedora` | Ganti gaya tampilan |
 | `bayangan 70` | Atur bayangan jendela |
+
+## Yang belum beres
+
+- Mode target ukuran berhenti di kualitas 50 kalau sudah muat.
+- JXL ke JPG lewat aplikasi belum memulihkan JPEG asli.
+- Di gaya Windows 95, sebagian teks susah dibaca.
+
+## Tanya jawab
+
+<details><summary>Kenapa muncul "cjxl tidak ditemukan"?</summary>
+
+Pasang libjxl dan pastikan `cjxl` serta `djxl` ada di PATH.
+</details>
+
+<details><summary>Kenapa hasil JXL kadang lebih besar?</summary>
+
+Biasanya karena mode lossless dipakai pada gambar yang sebelumnya sudah dikompres lossy, atau kualitas diset sangat tinggi.
+</details>
 
 ## Preset
 
