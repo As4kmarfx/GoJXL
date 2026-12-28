@@ -1,0 +1,8 @@
+:root{color-scheme:dark}body{margin:0;background:#121314;color:#eef2f2;font:16px/1.6 system-ui,sans-serif}
+main{max-width:920px;margin:auto;padding:32px 20px}img{width:100%;height:auto;margin:14px 0;border-radius:18px}
+h1{font-size:clamp(44px,10vw,96px);margin:0;background:linear-gradient(90deg,#5ab8b0,#eef2f2,#8a7ad0,#5ab8b0);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:geser 8s linear infinite}
+@keyframes geser{to{background-position:300%}}
+a{color:#5ab8b0}a:focus-visible{outline:3px solid #eef2f2}
+.muncul{animation:muncul linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+@keyframes muncul{from{opacity:.15;transform:scale(.94)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
